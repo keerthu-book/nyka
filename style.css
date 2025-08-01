@@ -1,0 +1,41 @@
+.main-heading{
+ color: rgb(159, 33, 163);
+}
+.main-button{
+    color: rgb(17, 1, 11);
+    background-color: rgba(151, 12, 116, 0.808);
+}
+.button{
+    color: rgb(8, 1, 5);
+    background-color: rgb(155, 60, 112);
+}
+.center-img{
+    position: absolute;
+    height: 150px;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    margin-left: 2cm;
+    margin-top: 3cm;
+    align-items: center;
+}
+.textarea{
+    height: 150px;
+    width: 50%;
+    background-color: rgb(5, 5, 5);
+    color: rgb(219, 240, 218);
+}
+.keerthana{
+   color: rgb(32, 63, 238);
+}
+.input {
+  color: rgb(192, 42, 100);
+    background-color: black;
+}
+.input{
+    background-color: black;
+    color: aliceblue;
+}
+.label{
+    color: rgb(224, 12, 12);
+}
